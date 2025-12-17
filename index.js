@@ -1,6 +1,6 @@
 const express = require('express');
 const admin = require("firebase-admin");
-const serviceAccount = require("petsadopt-admin-key.json");
+const serviceAccount = require("./petsadopt-admin-key.json");
 
 const app = express();
 const port = 3000;
